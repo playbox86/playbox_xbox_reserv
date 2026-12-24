@@ -1,0 +1,1767 @@
+
+    /* PlayStation background */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #001133, #000814);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .ps-shapes {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .ps-shapes span {
+      position: absolute;
+      font-size: 80px;
+      font-weight: bold;
+      color: rgba(255, 255, 255, 0.07);
+    }
+
+    .section,
+    header,
+    nav {
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      background: #161b22;
+      padding: 15px;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav {
+      background: #161b22;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      background: #2a2f36;
+      border: none;
+      padding: 10px 18px;
+      color: #ccc;
+      cursor: pointer;
+      border-radius: 6px;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .nav-btn:hover {
+      background: #444c56;
+    }
+
+    .nav-btn.active {
+      background: #238636;
+      color: #fff;
+    }
+
+    .section {
+      display: none;
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    /* Подписки */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px;
+      background: #161b22;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: #2a2f36;
+      border: none;
+      padding: 10px 18px;
+      color: #ccc;
+      cursor: pointer;
+      border-radius: 6px;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .tab-btn:hover {
+      background: #444c56;
+    }
+
+    .tab-btn.active {
+      background: #238636;
+      color: #fff;
+    }
+
+    .content {
+      display: none;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .content.active {
+      display: block;
+    }
+
+    .section-sub {
+      margin-bottom: 25px;
+    }
+
+    .section-sub h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      background: #21262d;
+      padding: 14px;
+      border-radius: 8px;
+      margin: 6px 0;
+      font-size: 18px;
+      line-height: 1.4;
+    }
+
+    @media (max-width:600px) {
+      .price {
+        font-size: 16px;
+      }
+    }
+
+    /* Контакты */
+    .contacts-list {
+      display: grid;
+      gap: 12px;
+      max-width: 520px;
+      margin: 10px auto 0;
+    }
+
+    .contact-item a {
+      display: inline-block;
+      background: #238636;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 8px;
+      transition: .2s;
+    }
+
+    .contact-item a:hover {
+      filter: brightness(1.1);
+    }
+
+    /* PlayStation shapes background */
+    body::before,
+    body::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 120px 120px;
+      background-position: 0 0, 60px 60px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .section,
+    header,
+    nav {
+      position: relative;
+      z-index: 1;
+    }
+
+
+    /* --- Unified clean styles --- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #132238;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, .25);
+    }
+
+    .card .cover {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card .card-body {
+      padding: 12px 12px 14px;
+    }
+
+    .card .title {
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+      min-height: 38px;
+    }
+
+    .prices {
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .price-row {
+      margin: 4px 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .flag {
+      height: 14px;
+      width: auto;
+      vertical-align: middle;
+      margin-right: 6px;
+      border-radius: 2px;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, .15);
+    }
+
+    .price-old {
+      color: #ff5a5a;
+      text-decoration: line-through;
+    }
+
+    .price-new {
+      color: #28d17c;
+      font-weight: 700;
+    }
+
+    .discount-note {
+      margin-top: 6px;
+      display: block;
+      opacity: .9;
+    }
+
+
+    /* --- Sticky search bars for catalog, preorders, novelties --- */
+    .section .search {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #0d1b2a;
+      padding: 14px;
+      font-size: 16px;
+      border: 2px solid #2ecc71;
+      margin-bottom: 12px;
+      color: #000;
+    }
+
+
+
+    /* Uniform green sticky search boxes */
+    .search-box.green {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #0b1533;
+      padding: 12px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, .08)
+    }
+
+    .search-box.green input {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 16px;
+      border: 0;
+      border-radius: 10px;
+      background: #16a34a;
+      color: #fff;
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(22, 163, 74, .25)
+    }
+
+    .search-box.green input::placeholder {
+      color: rgba(255, 255, 255, .9)
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: #ef4444;
+      font-weight: 600;
+    }
+
+    .new-price {
+      color: #22c55e;
+      font-weight: 700;
+    }
+  
+
+
+    /* === Catalog styles === */
+    .catalog .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px
+    }
+
+    .catalog .card {
+      background: #0f1733;
+      border: 1px solid #1b2a55;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+      transition: transform .18s
+    }
+
+    .catalog .card:hover {
+      transform: translateY(-4px)
+    }
+
+    .catalog .cover {
+      width: 100%;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      background: #061028;
+      display: block
+    }
+
+    .catalog .card-
+
+    /* PlayStation background */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #001133, #000814);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .ps-shapes {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .ps-shapes span {
+      position: absolute;
+      font-size: 80px;
+      font-weight: bold;
+      color: rgba(255, 255, 255, 0.07);
+    }
+
+    .section,
+    header,
+    nav {
+      position: relative;
+      z-index: 1;
+    }
+
+    .catalog .title {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.25;
+      min-height: 38px
+    }
+
+    .catalog .prices {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px
+    }
+
+    .catalog .price-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700
+    }
+
+    .catalog .flag {
+      width: 18px;
+      height: 12px;
+      border-radius: 2px;
+      box-shadow: 0 1px 0 rgba(0, 0, 0, .4) inset
+    }
+
+    .catalog .ruble {
+      font-variant-numeric: tabular-nums
+    }
+
+    /* PlayStation shapes background */
+    body::before,
+    body::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 120px 120px;
+      background-position: 0 0, 60px 60px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .section,
+    header,
+    nav {
+      position: relative;
+      z-index: 1;
+    }
+  
+
+
+  :root{
+    --xbox-green:#107c10;
+    --xbox-green-soft:#16a34a;
+    --xbox-bg:#050806;
+    --xbox-panel:#0b120d;
+    --xbox-panel-2:#101913;
+    --xbox-border:rgba(90,255,120,.18);
+    --xbox-text:#f5fff6;
+  }
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:Arial,sans-serif;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(16,124,16,.22), transparent 28%),
+      radial-gradient(circle at 85% 18%, rgba(34,197,94,.12), transparent 22%),
+      radial-gradient(circle at 50% 78%, rgba(22,163,74,.12), transparent 30%),
+      linear-gradient(135deg, #040604 0%, #08110a 46%, #030503 100%) !important;
+    color:var(--xbox-text) !important;
+  }
+  body::before,
+  body::after{
+    background-image:
+      linear-gradient(rgba(55,255,110,.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(55,255,110,.05) 1px, transparent 1px) !important;
+    background-size:46px 46px !important;
+    background-position:0 0, 0 0 !important;
+    opacity:.55;
+  }
+  header{
+    background:linear-gradient(180deg, rgba(16,124,16,.98), rgba(11,44,14,.95)) !important;
+    color:#fff !important;
+    letter-spacing:.6px;
+    box-shadow:0 10px 32px rgba(0,0,0,.35);
+    border-bottom:1px solid rgba(120,255,160,.18);
+  }
+  nav{
+    background:rgba(7,12,8,.9) !important;
+    backdrop-filter: blur(8px);
+    border-bottom:1px solid rgba(120,255,160,.08);
+    position:sticky !important;
+    top:0;
+    z-index:200;
+  }
+  .nav-btn, .tab-btn{
+    background:#151d17 !important;
+    color:#d8f8de !important;
+    border:1px solid rgba(140,255,170,.08);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.02);
+  }
+  .nav-btn:hover, .tab-btn:hover{
+    background:#1d2920 !important;
+    transform:translateY(-1px);
+  }
+  .nav-btn.active, .tab-btn.active, .contact-item a, #scrollTopBtn{
+    background:linear-gradient(180deg, #169c1f, #107c10) !important;
+    color:#fff !important;
+    box-shadow:0 0 0 1px rgba(255,255,255,.06), 0 10px 24px rgba(16,124,16,.35);
+  }
+  .section{
+    max-width:1180px !important;
+  }
+  .section h2{
+    font-size:30px;
+    margin:10px 0 18px;
+    color:#f6fff8;
+    text-shadow:0 0 16px rgba(16,124,16,.2);
+  }
+  .search-box.green{
+    background:rgba(6,10,7,.75) !important;
+    border:1px solid rgba(120,255,160,.08);
+    border-radius:16px;
+    margin-bottom:14px;
+    box-shadow:0 10px 30px rgba(0,0,0,.22);
+  }
+  .search-box.green input{
+    background:linear-gradient(180deg, #15803d, #107c10) !important;
+    color:#fff !important;
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 0 0 3px rgba(16,124,16,.14) !important;
+  }
+  .search-box.green input::placeholder{color:rgba(255,255,255,.92) !important;}
+  .card,
+  .catalog .card{
+    background:linear-gradient(180deg, rgba(15,24,17,.96), rgba(10,16,12,.98)) !important;
+    border:1px solid var(--xbox-border) !important;
+    box-shadow:0 14px 34px rgba(0,0,0,.32) !important;
+  }
+  .card:hover,
+  .catalog .card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 18px 40px rgba(0,0,0,.38), 0 0 0 1px rgba(100,255,120,.12) !important;
+  }
+  .card .title,
+  .catalog .title{
+    color:#f5fff6 !important;
+  }
+  .price, .content, .section-sub, .contacts-list{
+    color:#f5fff6;
+  }
+  .price{
+    background:linear-gradient(180deg, rgba(19,29,21,.96), rgba(11,18,12,.98)) !important;
+    border:1px solid rgba(120,255,160,.08);
+  }
+  .subscription-link a{
+    color:#7ee787 !important;
+  }
+  .discount-note, .discount{
+    color:#c9f8d0;
+    opacity:.95;
+  }
+  .flag[src=""]{display:none;}
+
+
+
+  .filter-panel{position:sticky;top:72px;z-index:99;display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px;padding:12px;background:rgba(6,10,7,.88);border:1px solid rgba(120,255,160,.12);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.22);backdrop-filter:blur(8px);}
+  .filter-btn,.filter-select{background:#151d17;color:#d8f8de;border:1px solid rgba(140,255,170,.14);border-radius:10px;padding:10px 13px;font-size:14px;font-weight:700;cursor:pointer;outline:none;}
+  .filter-btn:hover,.filter-select:hover{background:#1d2920;}
+  .filter-btn.active{background:linear-gradient(180deg,#169c1f,#107c10);color:#fff;box-shadow:0 8px 20px rgba(16,124,16,.35);}
+  .filter-btn.reset{margin-left:auto;}
+  .filter-count{margin:-6px 0 14px;color:#c9f8d0;font-size:14px;opacity:.95;}
+  @media(max-width:700px){.filter-panel{top:58px}.filter-btn,.filter-select{width:100%}.filter-btn.reset{margin-left:0}}
+
+
+
+  .release-year-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    margin:6px 0 8px;
+    padding:5px 9px;
+    border-radius:999px;
+    background:rgba(22,163,74,.16);
+    border:1px solid rgba(120,255,160,.24);
+    color:#d9ffe0;
+    font-size:13px;
+    font-weight:700;
+  }
+  .release-year-badge.unknown{
+    background:rgba(255,187,0,.12);
+    border-color:rgba(255,187,0,.28);
+    color:#ffe9a6;
+  }
+
+
+
+  /* The search field remains visible when filters collapse. */
+
+
+
+  .cart-choice-wrap{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px;}
+  .add-cart-btn{width:100%;padding:10px 12px;border:0;border-radius:10px;background:linear-gradient(180deg,#9bf00b,#107c10);color:#061006;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(16,124,16,.3);transition:.2s;}
+  .add-cart-btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+  .add-cart-btn.key{background:linear-gradient(180deg,#22c55e,#0f8f25);}
+  .add-cart-btn.store{background:linear-gradient(180deg,#d7ff55,#107c10);}
+  .add-cart-btn.subscription{max-width:280px;margin:10px 0 0;background:linear-gradient(180deg,#22c55e,#107c10);}
+  .cart-float{position:fixed;right:18px;bottom:18px;z-index:500;background:linear-gradient(180deg,#169c1f,#107c10);color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:12px 16px;font-weight:900;box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 20px rgba(34,197,94,.25);cursor:pointer;display:none;}
+  .cart-float.show{display:block}
+  .cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:600;display:none;align-items:flex-end;justify-content:flex-end;padding:18px;}
+  .cart-overlay.show{display:flex;}
+  .cart-panel{width:min(520px,100%);max-height:86vh;overflow:auto;background:linear-gradient(180deg,rgba(15,24,17,.98),rgba(10,16,12,.99));border:1px solid rgba(120,255,160,.22);border-radius:22px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.65);}
+  .cart-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;}
+  .cart-head h2{margin:0!important;font-size:24px!important;}
+  .cart-close{background:#2a2f36;color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px 11px;font-weight:900;cursor:pointer;}
+  .cart-item{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .cart-item-title{font-weight:800}.cart-item-meta{font-size:13px;color:#c9f8d0;margin-top:4px}.cart-item-price{font-weight:900;color:#9bf00b;white-space:nowrap}.cart-remove{background:#2a2f36;color:#fff;border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:8px 10px;cursor:pointer}.cart-remove:hover{background:#7f1d1d}.cart-summary{margin-top:14px;font-size:17px;line-height:1.7}.cart-summary strong{color:#9bf00b}.cart-tip{margin-top:8px;color:#ffe9a6}.cart-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.cart-btn{border:0;border-radius:10px;padding:12px 14px;color:#fff;font-weight:900;cursor:pointer}.cart-btn.copy{background:linear-gradient(180deg,#9bf00b,#107c10);color:#061006}.cart-btn.whatsapp{background:#25D366;color:#061006}.cart-btn.telegram{background:#229ED9}.cart-btn.vk{background:#0077ff}.cart-btn.max{background:linear-gradient(135deg,#00d4ff,#7c3aed)}.cart-btn.clear{background:#334155}.empty-cart{color:#c9f8d0;text-align:center;padding:22px}.release-year-badge{color:#9bf00b!important;border-color:rgba(155,240,11,.38)!important;background:rgba(155,240,11,.12)!important}.release-year-badge.unknown{color:#ffe9a6!important;border-color:rgba(255,187,0,.32)!important;background:rgba(255,187,0,.12)!important}
+  @media(max-width:700px){.cart-overlay{padding:10px}.cart-panel{max-height:88vh;border-radius:18px}.cart-item{grid-template-columns:1fr}.cart-item-price{white-space:normal}.cart-actions .cart-btn{width:100%}.cart-float{right:12px;bottom:12px}.cart-choice-wrap{gap:7px}}
+
+
+
+  .genre-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    margin:0 0 8px;
+    padding:5px 9px;
+    border-radius:999px;
+    background:rgba(59,130,246,.14);
+    border:1px solid rgba(96,165,250,.30);
+    color:#dbeafe;
+    font-size:13px;
+    font-weight:800;
+  }
+
+
+
+#catalog .card.playbox-preorder-virtual{position:relative}
+#catalog .card.playbox-preorder-virtual::after{content:"ПРЕДЗАКАЗ";position:absolute;top:10px;right:10px;z-index:20;padding:6px 9px;border-radius:999px;background:rgba(155,240,11,.95);color:#061006;border:1px solid rgba(255,255,255,.55);box-shadow:0 8px 20px rgba(0,0,0,.38);font-size:10px;font-weight:900;letter-spacing:.25px;pointer-events:none}
+#catalog .playbox-global-search-note{display:none;margin:-4px 0 14px;padding:9px 12px;border-radius:12px;background:rgba(16,124,16,.15);border:1px solid rgba(120,255,160,.18);color:#d8f8de;font-size:13px;font-weight:700}
+#catalog .playbox-global-search-note.show{display:block}
+
+
+
+  #xbox360 .legacy-section-note{margin:-4px 0 14px;padding:10px 12px;border-radius:12px;background:rgba(16,124,16,.13);border:1px solid rgba(120,255,160,.18);color:#d8f8de;font-size:13px;line-height:1.4}
+  #xbox360 .legacy-platform-badge{display:inline-flex;align-items:center;gap:5px;margin:6px 0 8px;padding:5px 9px;border-radius:999px;background:rgba(155,240,11,.12);border:1px solid rgba(155,240,11,.32);color:#dfffb1;font-size:12px;font-weight:900}
+  #xbox360 .legacy-platform-badge.original{background:rgba(59,130,246,.14);border-color:rgba(96,165,250,.30);color:#dbeafe}
+  #xbox360 .legacy-empty{grid-column:1/-1;padding:28px 16px;text-align:center;border:1px dashed rgba(120,255,160,.25);border-radius:16px;color:#c9f8d0;background:rgba(10,18,12,.55)}
+  #xbox360 .legacy-price-row{margin:6px 0;font-weight:800}
+  #xbox360 .xbox-legacy-card .cover{width:100%;aspect-ratio:2/3;object-fit:cover;background:#071008;display:block}
+  #xbox360 .xbox-legacy-card .card-body{display:flex;flex-direction:column;gap:6px}
+  #xbox360 .xbox-legacy-card .title{min-height:0;margin-bottom:2px}
+  @media(max-width:700px){#xbox360 .legacy-platform-badge{font-size:9px;padding:4px 5px;margin:3px 0 5px}}
+
+
+
+/* === Playbox Xbox: 2 карточки в ряд на мобильных === */
+@media (max-width: 700px) {
+  .section {
+    padding: 10px !important;
+  }
+
+  .grid,
+  .catalog .grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .card,
+  .catalog .card {
+    min-width: 0 !important;
+    width: 100% !important;
+    border-radius: 11px !important;
+  }
+
+  .card .cover,
+  .catalog .cover {
+    width: 100% !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+  }
+
+  .card .card-body,
+  .catalog .card-body {
+    padding: 8px 7px 9px !important;
+  }
+
+  .card .title,
+  .catalog .title {
+    font-size: 12px !important;
+    line-height: 1.22 !important;
+    min-height: 44px !important;
+    margin-bottom: 6px !important;
+    overflow-wrap: anywhere;
+  }
+
+  .prices,
+  .catalog .prices,
+  .price-row,
+  .catalog .price-row {
+    font-size: 11px !important;
+    line-height: 1.3 !important;
+    gap: 3px !important;
+  }
+
+  .release-year-badge,
+  .genre-badge {
+    font-size: 9px !important;
+    line-height: 1.2 !important;
+    padding: 4px 5px !important;
+    margin: 3px 0 5px !important;
+    gap: 3px !important;
+  }
+
+  .discount-note,
+  .discount,
+  .subscription-link {
+    font-size: 10px !important;
+    line-height: 1.25 !important;
+  }
+
+  .subscription-link a {
+    font-size: 10px !important;
+  }
+
+  .cart-choice-wrap {
+    gap: 5px !important;
+    margin-top: 7px !important;
+  }
+
+  .add-cart-btn {
+    padding: 8px 5px !important;
+    font-size: 10px !important;
+    border-radius: 8px !important;
+  }
+}
+
+/* Совсем узкие телефоны: всё равно оставляем 2 карточки */
+@media (max-width: 360px) {
+  .section {
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+  }
+
+  .grid,
+  .catalog .grid {
+    gap: 6px !important;
+  }
+
+  .card .title,
+  .catalog .title {
+    font-size: 11px !important;
+  }
+
+  .prices,
+  .catalog .prices,
+  .price-row,
+  .catalog .price-row {
+    font-size: 10px !important;
+  }
+}
+
+
+
+header.playbox-brand-header{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:10px !important;
+  text-align:center !important;
+}
+header.playbox-brand-header .playbox-brand-logo{
+  width:28px !important;
+  height:28px !important;
+  min-width:28px !important;
+  min-height:28px !important;
+  max-width:28px !important;
+  max-height:28px !important;
+  object-fit:contain !important;
+  display:block !important;
+  flex:0 0 28px !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+header.playbox-brand-header .playbox-brand-text{
+  display:inline-block;
+  line-height:1.2;
+}
+@media(max-width:700px){
+  header.playbox-brand-header{gap:8px !important;}
+  header.playbox-brand-header .playbox-brand-logo{
+    width:24px !important;
+    height:24px !important;
+    min-width:24px !important;
+    min-height:24px !important;
+    max-width:24px !important;
+    max-height:24px !important;
+    flex-basis:24px !important;
+  }
+}
+
+
+
+.price-row[data-xbox-market]{font-size:13px;line-height:1.4;align-items:flex-start;gap:4px}
+.price-row[data-xbox-market="TR"]{border-top:1px solid rgba(255,255,255,.09);padding-top:5px;margin-top:5px}
+.xbox-store-details{min-width:0;margin:10px 0 7px;border:1px solid rgba(155,240,11,.26);border-radius:10px;background:rgba(255,255,255,.035);overflow:hidden}
+.xbox-store-details summary{cursor:pointer;padding:10px 11px;font-size:13px;font-weight:700;color:#b7ffa1;list-style:revert}
+.xbox-store-details-body{padding:0 12px 12px;font-size:13px;line-height:1.55;white-space:normal;overflow-wrap:anywhere}
+.xbox-store-details-body h4{margin:10px 0 6px;font-size:13px;color:#b7ffa1}
+.xbox-store-details-body p{margin:0 0 9px;white-space:pre-wrap}
+.xbox-store-details-body ul{padding-left:18px;margin:3px 0 9px}
+.xbox-store-details-body li{margin:5px 0}
+.xbox-dlc-body .xbox-store-details summary{font-size:12px}
+.xbox-dlc-body .xbox-store-details-body{font-size:12px}
+.xbox-dlc-price-row{display:block;line-height:1.5;margin:4px 0;font-size:13px}
+.xbox-dlc-price-row[data-xbox-market="TR"]{border-top:1px solid rgba(255,255,255,.12);padding-top:6px}
+.xbox-dlc-add-cart-btn{margin:5px 0}
+
+
+
+/* The full description is stored in the card, but opens exclusively in the popup. */
+.xbox-store-details{min-width:0;max-width:100%;margin:10px 0 7px}
+.xbox-store-details>.xbox-store-details-body{display:none!important}
+.xbox-store-details>.xbox-store-details-trigger,
+.xbox-store-details>summary{display:block;width:100%;box-sizing:border-box;border:0;background:transparent;
+  padding:11px 12px;text-align:left;cursor:pointer;color:#c9ffa1;font:700 13px/1.45 inherit;
+  font-family:inherit;font-size:13px;font-weight:750;line-height:1.45;letter-spacing:0;}
+.xbox-store-details>summary{list-style:none}
+.xbox-store-details>summary::marker{content:""}
+.xbox-store-details>summary::-webkit-details-marker{display:none}
+.xbox-store-details>.xbox-store-details-trigger:hover,
+.xbox-store-details>summary:hover{background:rgba(155,240,11,.11);color:#e5ffd5}
+.xbox-store-details>.xbox-store-details-trigger:focus-visible,
+.xbox-store-details>summary:focus-visible{outline:2px solid #9bf00b;outline-offset:-2px;border-radius:8px}
+.xbox-dlc-body .xbox-store-details>.xbox-store-details-trigger,
+.xbox-dlc-body .xbox-store-details>summary{font-size:12px}
+.xbox-description-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;
+ width:min(740px,calc(100vw - 30px));max-width:none;
+ max-height:calc(100vh - 36px);max-height:calc(100dvh - 36px);
+ padding:0;overflow:hidden;border:1px solid rgba(155,240,11,.40);border-radius:18px;
+ background:#09120b;color:#ecf7e8;box-shadow:0 28px 90px rgba(0,0,0,.8);}
+.xbox-description-dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(5px)}
+.xbox-description-layout{display:flex;flex-direction:column;max-height:calc(100vh - 36px);max-height:calc(100dvh - 36px);min-height:0}
+.xbox-description-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+ flex:0 0 auto;padding:19px 22px 17px;border-bottom:1px solid rgba(155,240,11,.24);
+ background:linear-gradient(100deg,rgba(16,124,16,.30),rgba(155,240,11,.035))}
+.xbox-description-title{margin:0!important;color:#edffe5!important;font-size:20px!important;
+ font-weight:800;line-height:1.28;overflow-wrap:anywhere}
+.xbox-description-subtitle{margin:5px 0 0;color:#a5c6a0;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+.xbox-description-close{width:39px;height:39px;min-width:39px;display:flex;align-items:center;
+ justify-content:center;border:1px solid rgba(255,255,255,.2);border-radius:50%;
+ background:#162619;color:#fff;font-size:27px;line-height:1;cursor:pointer}
+.xbox-description-close:hover{background:#285c2c}
+.xbox-description-close:focus-visible{outline:2px solid #9bf00b;outline-offset:3px}
+.xbox-description-content{min-width:0;min-height:0;flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;
+ padding:19px 24px 25px;font-size:15px;line-height:1.7;overflow-wrap:anywhere;
+ -webkit-overflow-scrolling:touch;}
+.xbox-description-content h4{margin:4px 0 13px;font-size:17px;line-height:1.4;color:#baff86;font-weight:800}
+.xbox-description-content h4:not(:first-child){margin-top:25px;padding-top:16px;border-top:1px solid rgba(155,240,11,.2)}
+.xbox-description-content p{margin:0 0 13px;white-space:pre-line;line-height:1.7}
+.xbox-description-content ul{margin:4px 0 16px;padding:0 0 0 23px}
+.xbox-description-content li{margin:0 0 10px;padding-left:3px;line-height:1.6}
+.xbox-description-content li::marker{color:#9bf00b}
+html.playbox-description-open,body.playbox-description-open{overflow:hidden}
+@media(max-width:600px){
+ .xbox-description-dialog{width:calc(100vw - 12px);max-height:calc(100vh - 16px);
+ max-height:calc(100dvh - 16px);border-radius:14px}
+ .xbox-description-layout{max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px)}
+ .xbox-description-header{padding:14px 14px 13px;gap:9px}
+ .xbox-description-title{font-size:17px!important}
+ .xbox-description-subtitle{font-size:12px}
+ .xbox-description-close{width:40px;height:40px;min-width:40px;font-size:25px}
+ .xbox-description-content{padding:14px 16px 22px;font-size:14px;line-height:1.65}
+ .xbox-description-content h4{font-size:15px;margin-bottom:11px}
+ .xbox-description-content p{line-height:1.65}
+ .xbox-description-content ul{padding-left:21px}
+}
+
+
+
+/* Applies to all regional rows: games, preorders, retro Xbox and DLC. */
+.price-row[data-xbox-market] .xbox-price-regular,
+.xbox-dlc-price-row[data-xbox-market] .xbox-price-regular{color:#ffdc53!important;font-weight:800}
+.price-row[data-xbox-market] .old-price,
+.price-row[data-xbox-market] .price-old,
+.xbox-dlc-price-row[data-xbox-market] .old-price,
+.xbox-dlc-price-row[data-xbox-market] .price-old{color:#ff555f!important;text-decoration:line-through!important;text-decoration-color:#ff555f!important;font-weight:750}
+.price-row[data-xbox-market] .new-price,
+.price-row[data-xbox-market] .price-new,
+.xbox-dlc-price-row[data-xbox-market] .new-price,
+.xbox-dlc-price-row[data-xbox-market] .price-new{color:#4de58b!important;font-weight:800}
+.price-row[data-xbox-market] .xbox-account-note,
+.xbox-dlc-price-row[data-xbox-market] .xbox-account-note{color:#4de58b!important;font-weight:750}
+
+
+
+.price-row[data-xbox-market] .xbox-region-unavailable,
+.xbox-dlc-price-row[data-xbox-market] .xbox-region-unavailable{
+  color:#f5b4b6!important;font-weight:750;line-height:1.35
+}
+
+
+
+/* PLAYBOX REGION CART STYLE START */
+.cart-region-section{margin:12px 0 18px;padding:12px;border:1px solid rgba(155,240,11,.22);border-radius:15px;background:rgba(9,27,13,.7);min-width:0}
+.cart-region-head{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(155,240,11,.22);padding-bottom:10px;margin-bottom:2px}
+.cart-region-name{font-size:17px;font-weight:900;color:#f2fff1}
+.cart-region-account{color:#9bf00b;font-size:12px;font-weight:750;margin-top:3px}
+.cart-region-count{background:rgba(155,240,11,.1);border:1px solid rgba(155,240,11,.28);color:#d9ffd3;font-size:12px;font-weight:750;padding:5px 9px;border-radius:999px;white-space:nowrap}
+.cart-region-section .cart-item{grid-template-columns:minmax(0,1fr) auto 34px;gap:7px;padding:11px 0;min-width:0}
+.cart-region-section .cart-item-main{min-width:0;overflow-wrap:anywhere}
+.cart-region-section .cart-item-title{font-size:14px;line-height:1.3}
+.cart-region-section .cart-item-meta{font-size:12px;line-height:1.4;color:#bcdac5}
+.cart-region-section .cart-item-price{font-size:14px;white-space:nowrap;color:#ffd64a}
+.cart-region-section .cart-remove{width:32px;height:32px;padding:0;line-height:1;display:flex;align-items:center;justify-content:center}
+.cart-region-totals{padding:9px 0 2px;font-size:13px;display:grid;gap:5px}
+.cart-region-totals>div,.cart-summary-row,.cart-summary-total{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.cart-region-totals span{color:#d1d9d1}
+.cart-region-totals strong{font-variant-numeric:tabular-nums;color:#ecfff0}
+.cart-region-totals .cart-region-final{border-top:1px solid rgba(255,255,255,.12);padding-top:7px;margin-top:4px;font-size:15px;font-weight:900}
+.cart-region-totals .cart-region-final strong{color:#9bf00b}
+.cart-region-totals .cart-discount-value,.cart-summary .cart-discount-value{color:#9bf00b}
+.cart-summary{border-top:1px solid rgba(155,240,11,.24);padding-top:12px;margin-top:8px;display:grid;gap:6px;font-size:14px;line-height:1.5}
+.cart-summary-heading{font-size:18px;font-weight:900;margin-bottom:4px}
+.cart-summary-row>span{color:#d1d9d1}
+.cart-summary-total{margin-top:6px;padding:11px 12px;border-radius:12px;background:rgba(155,240,11,.12);border:1px solid rgba(155,240,11,.23);font-size:19px;font-weight:900}
+.cart-summary-total strong{color:#9bf00b;font-variant-numeric:tabular-nums}
+.cart-summary .cart-tip{font-size:12px;color:#dbebd8;line-height:1.5;margin-top:8px}
+@media(max-width:700px){.cart-region-section{padding:10px}.cart-region-section .cart-item{grid-template-columns:minmax(0,1fr) auto 32px}.cart-region-section .cart-item-price{font-size:13px}.cart-region-name{font-size:15px}.cart-region-count{font-size:11px;padding:4px 7px}.cart-summary-total{font-size:17px}}
+@media(max-width:355px){.cart-region-section .cart-item{grid-template-columns:minmax(0,1fr) 32px}.cart-region-section .cart-item-price{grid-column:1;grid-row:2}.cart-region-section .cart-remove{grid-column:2;grid-row:1/3}.cart-region-head{align-items:flex-start;flex-wrap:wrap}}
+/* PLAYBOX REGION CART STYLE END */
+
+
+
+
+.playbox-sale-end{box-sizing:border-box;display:block;width:fit-content;max-width:100%;margin:4px 0 8px;padding:4px 8px;border:1px solid rgba(255,191,57,.35);border-radius:7px;background:rgba(231,147,22,.14);color:#ffcf70;font-size:12px;font-weight:800;line-height:1.35;overflow-wrap:anywhere}
+.playbox-sale-end-common{margin-top:7px}
+.xbox-dlc-body .playbox-sale-end{font-size:11px;padding:4px 6px}
+@media(max-width:700px){.playbox-sale-end{font-size:10px;padding:3px 5px;margin:3px 0 6px}.xbox-dlc-body .playbox-sale-end{font-size:9px}}
+
+
+
+.xbox-dlc-block{margin-top:10px}
+.xbox-dlc-modal-btn{width:100%;box-sizing:border-box;padding:10px 9px;border:1px solid rgba(155,240,11,.45);border-radius:10px;background:linear-gradient(180deg,#169c1f,#107c10);color:#fff;font-size:13px;font-weight:900;cursor:pointer;box-shadow:0 8px 20px rgba(16,124,16,.30)}
+.xbox-dlc-modal-btn:hover{filter:brightness(1.08)}
+.xbox-dlc-dialog{width:min(820px,calc(100vw - 24px));max-height:90vh;margin:auto;padding:0;overflow:hidden;border:1px solid rgba(120,255,160,.28);border-radius:20px;background:linear-gradient(180deg,#0b160d,#050806);color:#fff;box-shadow:0 28px 80px rgba(0,0,0,.72)}
+.xbox-dlc-dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(5px)}
+.xbox-dlc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;border-bottom:1px solid rgba(120,255,160,.14);background:linear-gradient(90deg,rgba(16,124,16,.34),rgba(34,197,94,.10))}
+.xbox-dlc-head h2{margin:0!important;font-size:20px!important;line-height:1.2;color:#f5fff6!important}
+.xbox-dlc-close{flex:0 0 auto;width:38px;height:38px;padding:0;border:1px solid rgba(255,255,255,.13);border-radius:50%;background:#18231a;color:#fff;font-size:23px;line-height:1;cursor:pointer}
+.xbox-dlc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:16px;max-height:calc(90vh - 70px);overflow:auto}
+.xbox-dlc-item{min-width:0;overflow:hidden;border:1px solid rgba(120,255,160,.18);border-radius:16px;background:linear-gradient(180deg,rgba(15,24,17,.98),rgba(8,13,9,.99));box-shadow:0 12px 28px rgba(0,0,0,.36)}
+.xbox-dlc-cover{display:flex;width:100%;aspect-ratio:1/1;object-fit:cover;background:#071008;align-items:center;justify-content:center}
+.xbox-dlc-cover-placeholder{font-size:32px;font-weight:900;color:#9bf00b;background:radial-gradient(circle at center,rgba(155,240,11,.18),transparent 60%),#071008}
+.xbox-dlc-body{padding:12px}
+.xbox-dlc-title{min-height:38px;margin-bottom:9px;font-size:14px;line-height:1.3;font-weight:900;color:#fff;overflow-wrap:anywhere}
+.xbox-dlc-price-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:6px 0;padding:8px 9px;border:1px solid rgba(120,255,160,.13);border-radius:10px;background:rgba(16,124,16,.10);font-size:13px;font-weight:800}
+.xbox-dlc-discount{display:inline-block;margin:3px 0 7px;padding:4px 8px;border-radius:8px;background:rgba(155,240,11,.12);border:1px solid rgba(155,240,11,.35);color:#cfff86;font-size:11px;font-weight:900}
+.xbox-dlc-free{color:#9bf00b;font-weight:900}.xbox-dlc-na{color:#aeb8ae;font-weight:800}
+.xbox-dlc-item .add-cart-btn.dlc{margin-top:9px;width:100%;font-size:12px;padding:9px 7px}
+.xbox-dlc-unavailable{opacity:.55;cursor:not-allowed!important;filter:grayscale(.55)}
+.cart-btn.copy{background:linear-gradient(180deg,#9bf00b,#107c10);color:#061006}
+@media(max-width:700px){
+  .xbox-dlc-modal-btn{padding:8px 5px;font-size:10.5px}
+  .xbox-dlc-dialog{width:calc(100vw - 12px);max-height:94vh;border-radius:16px}
+  .xbox-dlc-head{padding:10px 11px}.xbox-dlc-head h2{font-size:15px!important}
+  .xbox-dlc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px;max-height:calc(94vh - 58px)}
+  .xbox-dlc-item{border-radius:12px}.xbox-dlc-body{padding:7px}
+  .xbox-dlc-title{min-height:42px;margin-bottom:6px;font-size:10.5px;line-height:1.2}
+  .xbox-dlc-price-row{gap:4px;margin:4px 0;padding:5px 4px;font-size:9.5px;line-height:1.15}
+  .xbox-dlc-discount{font-size:9px;padding:3px 5px;margin-bottom:4px}
+  .xbox-dlc-item .add-cart-btn.dlc{padding:7px 3px;font-size:9.5px;border-radius:8px}
+}
+
+
+
+.cart-added-toast{position:fixed;right:18px;bottom:88px;z-index:1200;display:flex;align-items:center;gap:7px;max-width:min(330px,calc(100vw - 36px));padding:10px 13px;border:1px solid rgba(155,240,11,.42);border-radius:999px;background:rgba(7,18,9,.96);color:#eaffdf;font-size:13px;font-weight:900;box-shadow:0 14px 38px rgba(0,0,0,.5),0 0 20px rgba(155,240,11,.18);opacity:0;transform:translateY(10px) scale(.96);pointer-events:none;transition:opacity .18s ease,transform .18s ease}
+.cart-added-toast.show{opacity:1;transform:translateY(0) scale(1)}
+.cart-float{display:none;align-items:center;justify-content:center;gap:7px}
+.cart-float.show{display:inline-flex}
+.cart-float-icon{line-height:1}.cart-float-label{line-height:1}.cart-float-count{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;padding:0 5px;border-radius:999px;background:#9bf00b;color:#061006;font-size:12px;font-weight:900;box-sizing:border-box}
+@keyframes xboxCartPulse{0%{transform:scale(1);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 12px rgba(155,240,11,.28)}45%{transform:scale(1.13);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 30px rgba(155,240,11,.9)}100%{transform:scale(1);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 18px rgba(155,240,11,.42)}}
+.cart-float.cart-float-pulse{animation:xboxCartPulse .72s ease}
+@media(max-width:700px){
+  .cart-float{right:12px!important;bottom:12px!important;width:58px!important;height:58px!important;padding:0!important;border-radius:50%!important;font-size:24px!important;gap:0!important;box-shadow:0 12px 32px rgba(0,0,0,.55),0 0 20px rgba(155,240,11,.42)!important}
+  .cart-float-label{display:none!important}
+  .cart-float-count{position:absolute;top:-5px;right:-5px;min-width:22px;height:22px;padding:0 5px;border:2px solid #071008;background:#9bf00b;color:#061006;font-size:11px}
+  .cart-added-toast{right:78px;bottom:18px;max-width:calc(100vw - 100px);padding:9px 12px;font-size:12px}
+}
+
+
+
+  .gamepass-block {
+    max-width: 760px;
+    margin: 30px auto;
+    padding: 26px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #101918, #172321);
+    border: 1px solid rgba(155, 240, 11, 0.25);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+  }
+
+  .gamepass-title {
+    text-align: center;
+    font-size: 32px;
+    margin: 0 0 8px;
+    color: #9bf00b;
+    text-shadow: 0 0 14px rgba(155,240,11,0.35);
+  }
+
+  .gamepass-subtitle {
+    text-align: center;
+    font-size: 16px;
+    color: #cfd8dc;
+    margin-bottom: 22px;
+  }
+
+  .gamepass-list {
+    display: grid;
+    gap: 12px;
+  }
+
+  .gamepass-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.04);
+    border-left: 5px solid #9bf00b;
+    padding: 15px 18px;
+    border-radius: 14px;
+    font-size: 19px;
+    font-weight: 600;
+    transition: 0.25s ease;
+  }
+
+  .gamepass-item:hover {
+    transform: translateY(-2px);
+    background: rgba(155,240,11,0.08);
+  }
+
+  .gamepass-item strong {
+    color: #9bf00b;
+    font-size: 21px;
+  }
+
+  /* Подписки: обычная цена или ручная скидка. Цвета как в Xbox-каталоге. */
+  .gamepass-prices {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: baseline;
+    gap: 5px 10px;
+    text-align: right;
+    min-width: 90px;
+  }
+  .gamepass-prices .gamepass-old-price {
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: line-through;
+    color: #ff6a6a;
+    opacity: .94;
+  }
+  .gamepass-prices .gamepass-current-price {
+    color: #9bf00b;
+    font-size: 21px;
+    font-weight: 750;
+  }
+  .gamepass-prices .gamepass-sale-end {
+    display: block;
+    flex-basis: 100%;
+    font-size: 12px;
+    font-weight: 500;
+    color: #cbd6c7;
+  }
+  .gamepass-item .add-cart-btn.subscription {
+    flex-basis: 100%;
+    margin: 5px 0 0;
+    max-width: 100%;
+    font-size: 13px;
+  }
+  .gamepass-item { flex-wrap: wrap; column-gap: 12px; row-gap: 7px; }
+  @media (max-width: 600px) {
+    .gamepass-prices { gap: 3px 6px; }
+    .gamepass-prices .gamepass-old-price { font-size: 13px; }
+    .gamepass-prices .gamepass-current-price { font-size: 18px; }
+    .gamepass-prices .gamepass-sale-end { font-size: 11px; }
+  }
+
+  /* КНОПКА */
+  .gamepass-btn {
+    display:inline-block;
+    background: linear-gradient(135deg, #9bf00b, #5ac800);
+    color:#000;
+    font-weight:bold;
+    font-size:18px;
+    padding:14px 24px;
+    border-radius:12px;
+    text-decoration:none;
+    box-shadow: 0 6px 18px rgba(155,240,11,0.35);
+    transition: 0.25s ease;
+  }
+
+  .gamepass-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(155,240,11,0.5);
+  }
+
+  @media (max-width: 600px) {
+    .gamepass-title {
+      font-size: 26px;
+    }
+
+    .gamepass-item {
+      font-size: 16px;
+      padding: 13px 14px;
+    }
+
+    .gamepass-item strong {
+      font-size: 18px;
+    }
+  }
+
+
+
+    #scrollTopBtn {
+      display: none;
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 99;
+      font-size: 22px;
+      border: none;
+      outline: none;
+      background-color: #238636;
+      color: white;
+      cursor: pointer;
+      padding: 15px;
+      border-radius: 50%;
+      transition: 0.3s;
+    }
+
+    #scrollTopBtn:hover {
+      background-color: #2ea043;
+    }
+  
+
+
+.playbox-xbox-dlc-search-results{
+  display:none;
+  margin:24px 0 8px;
+}
+.playbox-xbox-dlc-search-results.open{
+  display:block;
+}
+.playbox-xbox-dlc-search-results-head{
+  margin:0 0 14px !important;
+  font-size:24px !important;
+  text-align:left !important;
+}
+.playbox-xbox-dlc-search-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(225px,1fr));
+  gap:18px;
+}
+.playbox-xbox-dlc-search-results .xbox-dlc-item{
+  min-width:0;
+}
+@media(max-width:700px){
+  .playbox-xbox-dlc-search-results{
+    margin-top:18px;
+  }
+  .playbox-xbox-dlc-search-results-head{
+    font-size:20px !important;
+    margin-bottom:10px !important;
+  }
+  .playbox-xbox-dlc-search-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+  }
+}
+
+/* PLAYBOX XBOX MOBILE STICKY SEARCH (December 2026) */
+:root{
+  --playbox-nav-height: 70px;
+  --playbox-search-height: 74px;
+}
+/* The logo is intentionally allowed to scroll away; desktop navigation stays pinned. */
+body > nav{
+  position:sticky !important;
+  top:0 !important;
+  z-index:500 !important;
+}
+/* Keep search below the actual nav height, not under its buttons. */
+.section.active > .search-box.green{
+  position:sticky !important;
+  top:var(--playbox-nav-height) !important;
+  z-index:160 !important;
+}
+/* Desktop keeps its original filter behavior, but avoids covering sticky search. */
+.section.active > .filter-panel{
+  top:calc(var(--playbox-nav-height) + var(--playbox-search-height) + 6px);
+  z-index:150;
+}
+/* Search must fit the screen width even with its own padding. */
+.search-box.green input{box-sizing:border-box;}
+/* A single accessible scroll-to-top button works on desktop and mobile. */
+#scrollTopBtn{
+  display:none;
+  z-index:1000 !important;
+  touch-action:manipulation;
+}
+#scrollTopBtn.is-visible{display:block !important;}
+@media (max-width:900px){
+  /* Navigation and filters scroll naturally. Sticky preserves the search
+     box's space, so reversing direction cannot shift the grid. */
+  body{overflow-x:clip;}
+  body > nav{position:relative !important;top:auto !important;}
+  .section.active > .filter-panel{position:static;top:auto;}
+  .section.active > .search-box.green{
+    top:0 !important;
+    background:rgba(6,10,7,.98) !important;
+  }
+  .section.active > .search-box.green input{font-size:16px !important;}
+}
+@media (max-width:700px){
+  #scrollTopBtn{
+    right:18px;
+    bottom:calc(22px + env(safe-area-inset-bottom, 0px));
+  }
+}
+/* END PLAYBOX XBOX MOBILE STICKY SEARCH */
+
+
+/* PLAYBOX XBOX LANDSCAPE PHONE UI — compact browsing, December 2026.
+   Do not use a width-only query: landscape phones often have desktop-like widths.
+   Portrait phones and normal desktop windows keep their existing navigation. */
+.playbox-landscape-toolbar,
+.playbox-landscape-backdrop{display:none;}
+
+/* Enforce a mathematically square up-arrow even when host/mobile styles affect buttons. */
+#scrollTopBtn{
+  position:fixed !important;
+  right:18px !important;
+  bottom:calc(18px + env(safe-area-inset-bottom, 0px)) !important;
+  box-sizing:border-box !important;
+  width:52px !important;
+  height:52px !important;
+  min-width:52px !important;
+  max-width:52px !important;
+  min-height:52px !important;
+  max-height:52px !important;
+  aspect-ratio:1/1;
+  border-radius:50% !important;
+  padding:0 !important;
+  margin:0 !important;
+  line-height:1 !important;
+  font-size:29px !important;
+  font-weight:800 !important;
+  text-align:center !important;
+  vertical-align:middle !important;
+  box-shadow:0 6px 16px rgba(0,0,0,.4) !important;
+}
+#scrollTopBtn.is-visible{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+}
+#scrollTopBtn:not(.is-visible){display:none !important;}
+
+@media (orientation:landscape) and (max-height:600px) and (max-width:1200px) and (pointer:coarse){
+  :root{
+    --playbox-landscape-toolbar-height:44px;
+    --playbox-landscape-nav-popover-height:0px;
+  }
+  /* Only a slim, sticky toggle remains; default navigation is folded. */
+  .playbox-landscape-toolbar{
+    display:flex !important;
+    align-items:center;
+    position:sticky !important;
+    top:0 !important;
+    z-index:902 !important;
+    height:var(--playbox-landscape-toolbar-height);
+    margin:0;
+    padding:3px 12px;
+    box-sizing:border-box;
+    background:rgba(5,14,7,.96);
+    border-bottom:1px solid rgba(120,255,160,.14);
+  }
+  .playbox-landscape-toggle{
+    width:auto !important;
+    min-height:36px;
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    border:1px solid rgba(140,255,170,.28);
+    border-radius:10px;
+    padding:6px 13px;
+    background:linear-gradient(180deg,#17291b,#102015);
+    color:#e4ffea;
+    font-weight:750;
+    font-size:14px;
+    cursor:pointer;
+    touch-action:manipulation;
+  }
+  .playbox-landscape-chevron{font-size:17px;transition:transform .15s ease;}
+  body.playbox-landscape-menu-open .playbox-landscape-chevron{transform:rotate(180deg);}
+  body > nav{display:none !important;}
+  /* Search remains available both before and after the popup opens. */
+  .section.active > .search-box.green{
+    position:sticky !important;
+    top:var(--playbox-landscape-toolbar-height) !important;
+    z-index:250 !important;
+    margin-top:0 !important;
+    margin-bottom:5px !important;
+    padding:5px 8px !important;
+    border-radius:12px !important;
+  }
+  .section.active > .search-box.green input{
+    width:100%;
+    min-height:36px;
+    height:38px !important;
+    padding:6px 12px !important;
+    font-size:15px !important;
+  }
+  /* Hidden advanced filters occupy zero room, so card images start on-screen. */
+  .section.active > .filter-panel{display:none !important;}
+  .section.active > .filter-count{margin:4px 0 7px;}
+  .section.active > h2{font-size:21px !important;margin:5px 0 9px !important;}
+  .section.active > .grid{margin-top:0;}
+  .playbox-landscape-backdrop{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:770;
+    background:rgba(0,0,0,.48);
+    border:0;
+    padding:0;
+    cursor:pointer;
+  }
+  body.playbox-landscape-menu-open .playbox-landscape-backdrop{
+    display:block !important;
+  }
+  /* A floating menu, not a document block: catalog never moves down when opened. */
+  body.playbox-landscape-menu-open > nav{
+    display:flex !important;
+    position:fixed !important;
+    top:calc(var(--playbox-landscape-toolbar-height) + 4px) !important;
+    left:10px !important;
+    right:10px !important;
+    width:auto !important;
+    max-height:35vh;
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    z-index:850 !important;
+    border:1px solid rgba(140,255,170,.24);
+    border-radius:12px;
+    padding:9px;
+    gap:7px;
+    flex-wrap:wrap;
+    justify-content:center;
+    box-shadow:0 18px 35px rgba(0,0,0,.5);
+  }
+  body.playbox-landscape-menu-open > nav .nav-btn{
+    flex:0 1 auto;
+    padding:8px 11px;
+    margin:0;
+    font-size:13px;
+    white-space:normal;
+  }
+  body.playbox-landscape-menu-open .section.active > .filter-panel{
+    display:flex !important;
+    position:fixed !important;
+    top:calc(var(--playbox-landscape-toolbar-height) + var(--playbox-landscape-nav-popover-height) + 12px) !important;
+    left:10px !important;
+    right:10px !important;
+    width:auto !important;
+    z-index:840 !important;
+    max-height:37vh !important;
+    height:auto !important;
+    overflow:auto !important;
+    overscroll-behavior:contain;
+    padding:9px !important;
+    margin:0 !important;
+    border:1px solid rgba(140,255,170,.25) !important;
+    border-radius:12px;
+    opacity:1 !important;
+    transform:none !important;
+    pointer-events:auto !important;
+    align-items:center;
+    gap:7px;
+    box-shadow:0 18px 35px rgba(0,0,0,.5);
+  }
+  body.playbox-landscape-menu-open .section.active > .filter-panel .filter-btn,
+  body.playbox-landscape-menu-open .section.active > .filter-panel .filter-select{
+    width:auto !important;
+    flex:1 1 155px;
+    max-width:100%;
+    margin:0 !important;
+    font-size:13px;
+    padding:9px 10px;
+  }
+  /* Short screens should still show at least part of the catalog beside controls. */
+  #scrollTopBtn{
+    width:44px !important;
+    height:44px !important;
+    min-width:44px !important;
+    max-width:44px !important;
+    min-height:44px !important;
+    max-height:44px !important;
+    right:12px !important;
+    bottom:calc(12px + env(safe-area-inset-bottom, 0px)) !important;
+    font-size:25px !important;
+  }
+}
+/* END PLAYBOX XBOX LANDSCAPE PHONE UI */
+
+/* Proper top-level landscape drawer: always above the dimmed catalog.
+   The original navigation and filter nodes are inserted here while open. */
+.playbox-landscape-drawer{display:none;}
+@media (orientation:landscape) and (max-height:600px) and (max-width:1200px) and (pointer:coarse){
+  body.playbox-landscape-menu-open > .playbox-landscape-drawer{
+    display:block !important;
+    box-sizing:border-box;
+    position:fixed !important;
+    top:calc(var(--playbox-landscape-toolbar-bottom, 44px) + 4px) !important;
+    left:10px;
+    right:10px;
+    width:auto;
+    max-height:calc(100dvh - var(--playbox-landscape-toolbar-bottom, 44px) - 9px);
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    z-index:880 !important;
+    padding:9px;
+    border:1px solid rgba(140,255,170,.30);
+    border-radius:12px;
+    background:rgba(7,16,10,.99);
+    box-shadow:0 20px 50px rgba(0,0,0,.62);
+  }
+  .playbox-landscape-drawer > nav{
+    display:flex !important;
+    position:static !important;
+    top:auto !important;
+    left:auto !important;
+    right:auto !important;
+    width:100% !important;
+    max-height:none !important;
+    margin:0 !important;
+    padding:3px 4px 9px !important;
+    overflow:visible !important;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:7px;
+    z-index:auto !important;
+    box-shadow:none !important;
+  }
+  .playbox-landscape-drawer > nav .nav-btn{
+    margin:0 !important;
+    padding:9px 12px !important;
+    font-size:13px;
+    flex:0 1 auto;
+  }
+  .playbox-landscape-drawer > .filter-panel{
+    display:flex !important;
+    position:static !important;
+    top:auto !important;
+    left:auto !important;
+    right:auto !important;
+    width:100% !important;
+    max-height:none !important;
+    height:auto !important;
+    opacity:1 !important;
+    transform:none !important;
+    pointer-events:auto !important;
+    margin:7px 0 0 !important;
+    padding:8px !important;
+    overflow:visible !important;
+    box-sizing:border-box;
+    gap:7px;
+    z-index:auto !important;
+  }
+  .playbox-landscape-drawer > .filter-panel .filter-btn,
+  .playbox-landscape-drawer > .filter-panel .filter-select{
+    width:auto !important;
+    flex:1 1 152px;
+    padding:8px !important;
+    margin:0 !important;
+    font-size:13px;
+  }
+}
+
+/* PLAYBOX XBOX — FOUR COMPLETE COMPACT CARDS IN PHONE LANDSCAPE, 2026-12-14.
+   Landscape-only; portrait (2 columns) and mouse-based desktop retain their own styling.
+   Images are CONTAINED, not cropped, and all metadata / action buttons remain available. */
+@media (orientation:landscape) and (max-height:600px) and (max-width:1200px) and (pointer:coarse){
+  #catalog.section.active,
+  #xbox360.section.active,
+  #preorders.section.active{
+    box-sizing:border-box !important;
+    width:100% !important;
+    max-width:none !important;
+    padding:3px 7px 10px !important;
+    margin:0 auto !important;
+  }
+  #catalog.section.active > .grid,
+  #xbox360.section.active > .grid,
+  #preorders.section.active > .grid,
+  .section.active .playbox-xbox-dlc-search-grid{
+    display:grid !important;
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+    column-gap:6px !important;
+    row-gap:8px !important;
+    align-items:start !important;
+    width:100% !important;
+    margin:0 !important;
+  }
+  #catalog .card,
+  #xbox360 .card,
+  #preorders .card{
+    box-sizing:border-box !important;
+    width:100% !important;
+    min-width:0 !important;
+    overflow:hidden !important;
+    border-radius:8px !important;
+    transition:none !important;
+  }
+  #catalog .card:hover,
+  #xbox360 .card:hover,
+  #preorders .card:hover{
+    transform:none !important; /* prevents touching a card from covering its neighbor */
+  }
+  #catalog .card .cover,
+  #xbox360 .xbox-legacy-card .cover,
+  #preorders .card .cover{
+    display:block !important;
+    box-sizing:border-box !important;
+    width:100% !important;
+    height:clamp(58px,18vh,82px) !important;
+    max-height:82px !important;
+    aspect-ratio:auto !important;
+    object-fit:contain !important;
+    object-position:center center !important;
+    background:#071008 !important;
+  }
+  #catalog .card .card-body,
+  #xbox360 .card .card-body,
+  #preorders .card .card-body{
+    box-sizing:border-box !important;
+    min-width:0 !important;
+    padding:4px 5px 5px !important;
+    gap:2px !important;
+  }
+  #catalog .card .title,
+  #xbox360 .card .title,
+  #preorders .card .title{
+    box-sizing:border-box !important;
+    min-height:0 !important;
+    margin:0 0 3px !important;
+    font-size:10px !important;
+    line-height:1.13 !important;
+    font-weight:800 !important;
+    overflow-wrap:anywhere !important;
+  }
+  #catalog .card .release-year-badge,
+  #xbox360 .card .release-year-badge,
+  #preorders .card .release-year-badge,
+  #catalog .card .genre-badge,
+  #xbox360 .card .genre-badge,
+  #preorders .card .genre-badge,
+  #xbox360 .card .legacy-platform-badge{
+    box-sizing:border-box !important;
+    max-width:100% !important;
+    font-size:8.5px !important;
+    line-height:1.1 !important;
+    padding:2px 3px !important;
+    margin:1px 0 2px !important;
+    border-radius:5px !important;
+    white-space:normal !important;
+    overflow-wrap:anywhere !important;
+  }
+  #catalog .card .prices,
+  #xbox360 .card .prices,
+  #preorders .card .prices{
+    display:block !important;
+    margin:1px 0 0 !important;
+    padding:0 !important;
+    font-size:9px !important;
+    line-height:1.15 !important;
+  }
+  #catalog .card .price-row,
+  #xbox360 .card .price-row,
+  #preorders .card .price-row{
+    display:block !important;
+    box-sizing:border-box !important;
+    width:100% !important;
+    min-width:0 !important;
+    margin:2px 0 !important;
+    padding:1px 0 !important;
+    font-size:9px !important;
+    line-height:1.15 !important;
+    overflow-wrap:anywhere !important;
+    white-space:normal !important;
+  }
+  #catalog .card .price-row[data-xbox-market="TR"],
+  #xbox360 .card .price-row[data-xbox-market="TR"],
+  #preorders .card .price-row[data-xbox-market="TR"]{
+    padding-top:2px !important;
+    margin-top:3px !important;
+  }
+  #catalog .card .xbox-account-note,
+  #xbox360 .card .xbox-account-note,
+  #preorders .card .xbox-account-note{
+    font-size:8.5px !important;
+    line-height:1.1 !important;
+    overflow-wrap:anywhere !important;
+  }
+  #catalog .card .playbox-sale-end,
+  #xbox360 .card .playbox-sale-end,
+  #preorders .card .playbox-sale-end,
+  #catalog .card .discount,
+  #preorders .card .discount,
+  #catalog .card .subscription-link,
+  #preorders .card .subscription-link{
+    font-size:8.5px !important;
+    line-height:1.12 !important;
+    padding:2px 3px !important;
+    margin:1px 0 2px !important;
+  }
+  #catalog .card .subscription-link a,
+  #preorders .card .subscription-link a{font-size:8.5px !important;}
+  #catalog .card .xbox-store-details,
+  #xbox360 .card .xbox-store-details,
+  #preorders .card .xbox-store-details{
+    box-sizing:border-box !important;
+    margin:2px 0 1px !important;
+    border-radius:5px !important;
+  }
+  #catalog .card .xbox-store-details-trigger,
+  #xbox360 .card .xbox-store-details-trigger,
+  #preorders .card .xbox-store-details-trigger,
+  #catalog .card .xbox-dlc-modal-btn,
+  #xbox360 .card .xbox-dlc-modal-btn,
+  #preorders .card .xbox-dlc-modal-btn{
+    box-sizing:border-box !important;
+    display:block !important;
+    width:100% !important;
+    height:auto !important;
+    min-height:23px !important;
+    padding:3px 4px !important;
+    margin:0 !important;
+    border-radius:5px !important;
+    font-size:8.5px !important;
+    line-height:1.12 !important;
+    white-space:normal !important;
+    overflow-wrap:anywhere !important;
+    text-align:center !important;
+    touch-action:manipulation;
+  }
+  #catalog .card .xbox-dlc-block,
+  #xbox360 .card .xbox-dlc-block,
+  #preorders .card .xbox-dlc-block{margin:2px 0 0 !important;}
+  #catalog .card.playbox-preorder-virtual::after{
+    top:3px !important;right:3px !important;
+    padding:3px 4px !important;font-size:7px !important;
+  }
+  /* Separate results for DLC search also fit the same four-column layout. */
+  .section.active .playbox-xbox-dlc-search-grid .xbox-dlc-item{
+    min-width:0 !important;
+    border-radius:8px !important;
+  }
+  .section.active .playbox-xbox-dlc-search-grid .xbox-dlc-cover{
+    width:100% !important;height:clamp(58px,18vh,82px) !important;
+    aspect-ratio:auto !important;object-fit:contain !important;
+  }
+  .section.active .playbox-xbox-dlc-search-grid .xbox-dlc-body{padding:5px !important;}
+  .section.active .playbox-xbox-dlc-search-grid .xbox-dlc-title{font-size:9px !important;min-height:0 !important;}
+  .section.active .playbox-xbox-dlc-search-grid .xbox-dlc-price-row{font-size:8.5px !important;padding:4px !important;}
+  /* More room for cards: compact labels above the grid, search remains sticky. */
+  .section.active > .filter-count{min-height:0 !important;padding:0 !important;margin:1px 0 !important;font-size:10px !important;}
+  .section.active > h2{font-size:13px !important;line-height:1.2 !important;margin:1px 0 3px !important;}
+  #scrollTopBtn{z-index:800 !important;}
+}
+/* END PLAYBOX XBOX FOUR-COLUMN LANDSCAPE */
+
+/* Small-height refinement: devote the landscape viewport to cards, not the site banner.
+   Navigation is still accessible from the drawer and search remains sticky. */
+@media (orientation:landscape) and (max-height:600px) and (max-width:1200px) and (pointer:coarse){
+  header.playbox-brand-header{display:none !important;}
+  #catalog .card .cover,
+  #xbox360 .xbox-legacy-card .cover,
+  #preorders .card .cover{
+    height:clamp(50px,14vh,68px) !important;
+    max-height:68px !important;
+  }
+  #catalog .card .card-body,
+  #xbox360 .card .card-body,
+  #preorders .card .card-body{
+    display:grid !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    align-content:start !important;
+    column-gap:3px !important;
+    row-gap:2px !important;
+  }
+  #catalog .card .title,
+  #xbox360 .card .title,
+  #preorders .card .title,
+  #catalog .card .prices,
+  #xbox360 .card .prices,
+  #preorders .card .prices,
+  #catalog .card .discount,
+  #xbox360 .card .discount,
+  #preorders .card .discount{
+    grid-column:1/-1 !important;
+  }
+  #catalog .card .release-year-badge,
+  #xbox360 .card .release-year-badge,
+  #preorders .card .release-year-badge{
+    grid-column:1 !important;
+    width:100% !important;
+    margin:0 !important;
+  }
+  #catalog .card .genre-badge,
+  #xbox360 .card .genre-badge,
+  #preorders .card .genre-badge{
+    grid-column:2 !important;
+    width:100% !important;
+    margin:0 !important;
+  }
+  #catalog .card .xbox-store-details,
+  #xbox360 .card .xbox-store-details,
+  #preorders .card .xbox-store-details{grid-column:1 !important;margin:1px 0 !important;}
+  #catalog .card .xbox-dlc-block,
+  #xbox360 .card .xbox-dlc-block,
+  #preorders .card .xbox-dlc-block{grid-column:2 !important;margin:1px 0 !important;}
+  #catalog .card .subscription-link,
+  #xbox360 .card .subscription-link,
+  #preorders .card .subscription-link,
+  #catalog .card .playbox-sale-end,
+  #xbox360 .card .playbox-sale-end,
+  #preorders .card .playbox-sale-end{
+    grid-column:1/-1 !important;
+  }
+  #catalog .card .xbox-store-details-trigger,
+  #xbox360 .card .xbox-store-details-trigger,
+  #preorders .card .xbox-store-details-trigger,
+  #catalog .card .xbox-dlc-modal-btn,
+  #xbox360 .card .xbox-dlc-modal-btn,
+  #preorders .card .xbox-dlc-modal-btn{
+    font-size:8px !important;
+    padding:3px 2px !important;
+    min-height:25px !important;
+  }
+  .section.active > .search-box.green{
+    padding:2px 6px !important;
+    margin:0 0 2px !important;
+    border-radius:8px !important;
+  }
+  .section.active > .search-box.green input{
+    height:31px !important;
+    min-height:31px !important;
+    font-size:13px !important;
+    padding:3px 9px !important;
+  }
+}
+
+/* PLAYBOX XBOX — scroll-to-top stays bottom-center and does not cover the
+   floating cart on the right. Applies to portrait, landscape and desktop.
+   Keep the existing per-breakpoint bottom spacing and circular dimensions. */
+#scrollTopBtn{
+  left:50% !important;
+  right:auto !important;
+  transform:translateX(-50%) !important;
+}
